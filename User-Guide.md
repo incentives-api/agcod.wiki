@@ -1,4 +1,4 @@
-##Use Cases
+## Use Cases
 AGCOD provides an unique, client-controlled experience in a secure way, while removing the need for inventory storage.  There are a variety of use cases, including but not limited to:<br>
 * Customer acquisition<br>
 * Employee incentives<br>
