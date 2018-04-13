@@ -1,4 +1,4 @@
-To use the AGCOD system, there is a one-time setup of the following steps.  Once you have completed these, proceed to the <a href="https://s3-us-west-2.amazonaws.com/incentives-api-setup/index.html"> API Integration Guide</a>.
+To use the AGCOD system, there is a one-time setup of the following steps.  Once you have completed each step, proceed to the <a href="https://s3-us-west-2.amazonaws.com/incentives-api-setup/index.html"> API Integration Guide</a>.
 
 ## 1. Assignment of Partner ID
 Your Account Manager will provide you with a unique, 5-character, case-sensitive Partner ID.  This identifier is required in all requests to the AGCOD service.  If you have not received a Partner ID, contact your Account Manager or <a href='mailto:giftcardsales@amazon.com&amp;subject=Partner ID for AGCOD'>giftcardsales@amazon.com</a>.
