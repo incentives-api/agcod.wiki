@@ -4,6 +4,6 @@
 
 <a href="https://github.com/incentives-api/agcod/wiki/Quick-Start-Guide">Quick Start Guide</a>
 
-User Guide
+<a href="https://github.com/incentives-api/agcod/wiki/User-Guide">User Guide</a>
 
 FAQ
