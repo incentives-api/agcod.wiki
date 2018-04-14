@@ -16,8 +16,8 @@ To stay in compliance with the <a href='https://www.amazon.com/gp/help/customer/
 * Note that for Login and Receive, there is no GC ID in the load request.  Partners should retain the RequestId in case they need to void a request.<br>
 
 ## Reseller Info
-If you are an Amazon Gift Cards Reseller, click here for additional information.
+If you are an Amazon Gift Cards Reseller, click here for important additional information.
 
 ## Legal
-text text text
+By integrating with and using the AGCOD API, you (on behalf of yourself or the business you represent) agree to be bound by the Amazon Incentives API Services Terms located at <a href="https://www.amazon.com/gp/help/customer/display.html?nodeId=202120960">https://www.amazon.com/gp/help/customer/display.html?nodeId=202120960</a>.
 
