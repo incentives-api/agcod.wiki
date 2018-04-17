@@ -37,8 +37,8 @@ Different countries have different regulations on the upper limit for stored val
 <td>&nbsp;€0.01-€5000</td>
 <td>&nbsp;€0.01-€5000</td>
 <td>&nbsp;£0.01-£5000</td>
-<td>&nbsp;¥0.01-¥5000</td>
-<td>&nbsp;¥0.01-¥5000</td>
+<td>&nbsp;¥0.01-¥500000</td>
+<td>&nbsp;¥0.01-¥500000</td>
 <td>&nbsp;$0.01-$5000</td>
 </tr>
 </tbody>
