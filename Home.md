@@ -11,3 +11,6 @@ This documentation is for developers and companies who integrate with the Amazon
 ## FAQ
 
 ## Contact
+If you have any questions, email us at <a href="mailto:incentives-api@amazon.com>incentives-api@amazon.com</a>
+
+Please log any issues on the site <a href="https://github.com/incentives-api/agcod/issues">here</a>.
