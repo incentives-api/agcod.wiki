@@ -1,5 +1,7 @@
 # Welcome to the AGCOD wiki!
 
+This documentation is for developers and companies who integrate with the Amazon Incentives Amazon Gift Codes on Demand (AGCOD) API.  Please read the links below to get started.
+
 ## <a href="https://github.com/incentives-api/agcod/wiki/About-Amazon-Gift-Codes-on-Demand">Amazon Gift Cards on Demand</a>
 
 ## <a href="https://github.com/incentives-api/agcod/wiki/Quick-Start-Guide">Quick Start Guide</a>
