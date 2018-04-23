@@ -8,7 +8,7 @@ This documentation is for developers and companies who integrate with the Amazon
 
 ## <a href="https://github.com/incentives-api/agcod/wiki/User-Guide">User Guide</a>
 
-## FAQ
+## <a href="https://github.com/incentives-api/agcod/wiki/FAQ">FAQ</a>
 
 ## Contact
 If you have any questions, email us at incentives-api@amazon.com.
